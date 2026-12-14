@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📰 Web Search & Mining
+# Web Search & Mining
 
 **Klasifikasi Berita Indonesia: Sport vs Finance**
 
@@ -14,13 +14,13 @@ Tugas mata kuliah Pencarian dan Penambangan Web - disusun dengan metodologi CRIS
 
 ---
 
-## 📖 Tentang Proyek
+## Tentang Proyek
 
 Proyek ini mengumpulkan dan menyiapkan dataset **200 artikel berita** berbahasa Indonesia dari [detik.com](https://detik.com), untuk klasifikasi teks berita ke dalam dua kategori: **Sport** dan **Finance**, dengan representasi TF-IDF, PCA, SVD, dan skip-gram yang dibangun manual, serta aplikasi Streamlit.
 
-**📚 Baca dokumentasi lengkap →** [haninhammoud01.github.io/web-search-mining](https://haninhammoud01.github.io/web-search-mining/intro.html)
+**Baca dokumentasi lengkap →** [haninhammoud01.github.io/web-search-mining](https://haninhammoud01.github.io/web-search-mining/intro.html)
 
-## 🗂️ Struktur Proyek
+## Struktur Proyek
 
 ```
 ppw/
@@ -43,23 +43,23 @@ ppw/
 └── intro.md
 ```
 
-## 🚀 Aplikasi
+## Aplikasi
 
 ```bash
 pip install -r requirements.txt
 streamlit run deployment/app.py
 ```
 
-## 📊 Ringkasan Dataset
+## Ringkasan Dataset
 
 | Kategori | Jumlah Artikel | ID Range |
 |----------|:---:|:---:|
-| ⚽ Sport | 100 | 1–100 |
-| 💰 Finance | 100 | 101–200 |
+| Sport | 100 | 1–100 |
+| Finance | 100 | 101–200 |
 
 **Kolom:** `id` · `isi_berita` · `label` · `url`
 
-## 🛠️ Tools
+## Tools
 
 `Python` · `Trafilatura` · `Pandas` · `scikit-learn` · `NumPy` · `Streamlit` · `Jupyter Book`
 
